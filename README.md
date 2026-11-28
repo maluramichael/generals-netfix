@@ -1,5 +1,10 @@
 # generals-netfix
 
+<!-- links:start -->
+[![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=generals-netfix)
+[![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=generals-netfix)
+<!-- links:end -->
+
 Bug fixes for Command & Conquer Zero Hour, focused on multiplayer (desyncs, connection drops). Everything else stays as in the original game.
 
 - Base: the original source code from EA (`electronicarts/CnC_Generals_Zero_Hour`, commit `0a05454`), imported unchanged.
