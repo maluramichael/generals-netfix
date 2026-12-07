@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=generals-netfix)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=generals-netfix)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=generals-netfix)
 <!-- links:end -->
 
 Bug fixes for Command & Conquer Zero Hour, focused on multiplayer (desyncs, connection drops). Everything else stays as in the original game.
@@ -14,6 +15,8 @@ Bug fixes for Command & Conquer Zero Hour, focused on multiplayer (desyncs, conn
 Target is Windows XP SP3 and later. Build with `scripts\build-xp.ps1` (Visual Studio 2022 with the v141 toolset, "C++ Windows XP Support for VS 2017 (v141)" and MFC for v141). The result is `build\xp\GeneralsMD\generalszh.exe`, copy it into the Zero Hour folder. `scripts\check-xp-imports.ps1` checks the EXE against the system DLLs of XP SP3.
 
 For multiplayer, every player needs the same EXE.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=generals-netfix).
 
 The original README from EA follows.
 
